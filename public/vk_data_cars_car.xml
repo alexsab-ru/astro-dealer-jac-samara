@@ -64,13 +64,13 @@
       <images>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/0/full.webp?v=57f8eb50c18e</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/1/full.webp?v=4a093c10956e</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/2/full.webp?v=e41eca559e08</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/2/full.webp?v=65f93bea6a95</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/3/full.webp?v=037a5d7d11dd</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/4/full.webp?v=1a21220d2911</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/5/full.webp?v=b98069f22e88</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/6/full.webp?v=654f6e71ede2</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/7/full.webp?v=38a54e8e4682</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/8/full.webp?v=49cf180f84c7</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/8/full.webp?v=aa3e7acb08e7</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/9/full.webp?v=cc11e87b68a1</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/10/full.webp?v=329770b02127</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006748/11/full.webp?v=6833839c84a4</image>
@@ -120,11 +120,11 @@
       <availability>В наличии</availability>
       <description>Автомобиль Jac T9, Explore, 2.0 AT (224 л.с.) 4WD, 2026 г., серебряный</description>
       <images>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/0/full.webp?v=9085fb1acab0</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/0/full.webp?v=5946674dfc26</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/1/full.webp?v=9f7fe1807a17</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/2/full.webp?v=b67b4bfea827</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/3/full.webp?v=c03c60ab07af</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/4/full.webp?v=249dcbf190b0</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/4/full.webp?v=8608d4053b9c</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/5/full.webp?v=11eb0a7d0826</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/6/full.webp?v=7a72f0183d6c</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/7/full.webp?v=b7e0d8231624</image>
@@ -204,8 +204,8 @@
       <description>Автомобиль Jac T9, Explore, 2.0 AT (224 л.с.) 4WD, 2026 г.</description>
       <images>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/0/full.webp?v=431f047baec1</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/1/full.webp?v=b402c70befb2</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/2/full.webp?v=0b89f63fea87</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/1/full.webp?v=a0010571aeca</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/2/full.webp?v=0ea0982eedbc</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/3/full.webp?v=312c741663b9</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/4/full.webp?v=a54123e03774</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006838/5/full.webp?v=74b9721b1486</image>
@@ -305,9 +305,9 @@
       <description>Автомобиль Jac T9, Explore, 2.0 AT (224 л.с.) 4WD, 2026 г., синий</description>
       <images>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/0/full.webp?v=903a5a93f5f5</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/1/full.webp?v=c6baa6618bea</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/1/full.webp?v=ad5088641d4e</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/2/full.webp?v=1ca1fa75ca4b</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/3/full.webp?v=34e4f56742b5</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/3/full.webp?v=4544fda8ea02</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/4/full.webp?v=e6242bb96268</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/5/full.webp?v=6de6da491bd6</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006872/6/full.webp?v=37443db2c0f6</image>
@@ -336,13 +336,13 @@
       <images>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/0/full.webp?v=6f33ea673cdc</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/1/full.webp?v=fe1786a1bb7c</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/2/full.webp?v=a8d65ed493eb</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/2/full.webp?v=67057749d8f6</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/3/full.webp?v=582b1e82ce1c</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/4/full.webp?v=4609bd991b6c</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/5/full.webp?v=06ec95567cbe</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/6/full.webp?v=ae56ccea2938</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/7/full.webp?v=4425a32dde22</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/8/full.webp?v=cdca39b065f1</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/8/full.webp?v=cfa292d5dd24</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/9/full.webp?v=eb5fe8d7c5f7</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/10/full.webp?v=8af43f923a8a</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007429/11/full.webp?v=4456455f82f9</image>
@@ -484,7 +484,7 @@
       <availability>В наличии</availability>
       <description>Автомобиль Jac T9, Explore, 2.0 AT (224 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/0/full.webp?v=2058db28a822</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/0/full.webp?v=02f2565abad3</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/1/full.webp?v=9577d3fd6143</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/2/full.webp?v=bd1bfac49b8e</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/3/full.webp?v=ab014b648ea7</image>
@@ -492,7 +492,7 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/5/full.webp?v=2fdffaf27bb8</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/6/full.webp?v=f11325a30f1f</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/7/full.webp?v=23f17dcfb9fc</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/8/full.webp?v=9fe4e6a778b1</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/8/full.webp?v=a59a0f6975ef</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/9/full.webp?v=2b9d0cce3e8a</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/10/full.webp?v=af517cd32cfc</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/11/full.webp?v=a28a5d725889</image>
@@ -820,37 +820,6 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010425/37/full.webp?v=20e6b01f5289</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010425/38/full.webp?v=07f8dca56eaf</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010425/39/full.webp?v=a1995efba91c</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>RUNSJAPE9TU008722</unique_id>
-      <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-blue-2026/</url>
-      <mark_id>Jac</mark_id>
-      <folder_id>T9</folder_id>
-      <year>2026</year>
-      <vin>RUNSJAPE9TU008722</vin>
-      <price>3819000</price>
-      <sale_price>3719000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>100000</max_benefit>
-      <color>синий</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г., синий</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/0/full.webp?v=244a07245937</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/1/full.webp?v=f2c1b29c1119</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/2/full.webp?v=cbccc0d92efa</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/3/full.webp?v=ca95c5bf8605</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/4/full.webp?v=ac1dfea5abf3</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/5/full.webp?v=ab8ce9b287af</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/6/full.webp?v=d1b6163e14eb</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/7/full.webp?v=9934987356ac</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/8/full.webp?v=7bf11af86838</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/9/full.webp?v=b3d2323cc934</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/10/full.webp?v=6a4ec73fd6ce</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/11/full.webp?v=f3435329fd51</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/12/full.webp?v=be2d92a7b252</image>
       </images>
     </car>
   </cars>

@@ -55,7 +55,7 @@
     <model>T9</model>
     <year>2026</year>
     <title>Jac T9 Explore 2026</title>
-    <image_link>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/0/full.webp?v=9085fb1acab0</image_link>
+    <image_link>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU006792/0/full.webp?v=5946674dfc26</image_link>
     <price>3719000 RUB</price>
     <sale_price>3419000 RUB</sale_price>
     <min_price>3419000 RUB</min_price>
@@ -239,7 +239,7 @@
     <model>T9</model>
     <year>2026</year>
     <title>Jac T9 Explore 2026</title>
-    <image_link>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/0/full.webp?v=2058db28a822</image_link>
+    <image_link>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU007628/0/full.webp?v=02f2565abad3</image_link>
     <price>3719000 RUB</price>
     <sale_price>3419000 RUB</sale_price>
     <min_price>3419000 RUB</min_price>
@@ -390,29 +390,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>RUNSJAP39TU010425</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>RUNSJAPE9TU008722</id>
-    <link>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-blue-2026/</link>
-    <brand>Jac</brand>
-    <model>T9</model>
-    <year>2026</year>
-    <title>Jac T9 Explore 2026</title>
-    <image_link>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU008722/0/full.webp?v=244a07245937</image_link>
-    <price>3819000 RUB</price>
-    <sale_price>3719000 RUB</sale_price>
-    <min_price>3719000 RUB</min_price>
-    <max_price>3819000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Темно-синий</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>RUNSJAPE9TU008722</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
