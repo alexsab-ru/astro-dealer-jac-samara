@@ -617,41 +617,6 @@
       </images>
     </car>
     <car>
-      <unique_id>RUNSJAP39TU009239</unique_id>
-      <url>https://jac-samara.ru/cars/jac-t9-urban-20-at-224-hp-4wd-urban-silver-2026/</url>
-      <mark_id>Jac</mark_id>
-      <folder_id>T9</folder_id>
-      <year>2026</year>
-      <vin>RUNSJAP39TU009239</vin>
-      <price>3789000</price>
-      <sale_price>3789000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>серебряный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jac T9, Urban, Urban 2.0 AT (224 л.с.) 4WD, 2026 г., серебряный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/0/full.webp?v=cb04ed2f9a21</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/1/full.webp?v=7dfa33fa1fca</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/2/full.webp?v=2e78f3cfed80</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/3/full.webp?v=6cddb1a4202f</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/4/full.webp?v=808329077abd</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/5/full.webp?v=fc522d547d7b</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/6/full.webp?v=f64922aa6fd6</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/7/full.webp?v=ce99e21978b0</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/8/full.webp?v=950e3d73e47c</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/9/full.webp?v=eb3b0b81972a</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/10/full.webp?v=e973bffb7fc0</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/11/full.webp?v=276fdc3c5648</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/12/full.webp?v=cfcd885a657d</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/13/full.webp?v=0aa9e73b0573</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/14/full.webp?v=1e1a7cbd16ae</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/15/full.webp?v=15a3109b26fb</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU009239/16/full.webp?v=77a618e7c42b</image>
-      </images>
-    </car>
-    <car>
       <unique_id>RUNSJAP39TU010382</unique_id>
       <url>https://jac-samara.ru/cars/jac-t9-urban-20-at-224-hp-4wd-urban-black-2026/</url>
       <mark_id>Jac</mark_id>
