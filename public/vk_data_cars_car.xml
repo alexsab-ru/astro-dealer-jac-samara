@@ -47,6 +47,27 @@
       </images>
     </car>
     <car>
+      <unique_id>EBEMARF8XT0029510</unique_id>
+      <url>https://jac-samara.ru/cars/jac-rf8-20-at-236-hp-flagship-black-2026/</url>
+      <mark_id>Jac</mark_id>
+      <folder_id>RF8</folder_id>
+      <year>2026</year>
+      <vin>EBEMARF8XT0029510</vin>
+      <price>4875000</price>
+      <sale_price>4500000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>375000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Минивэн</body_type>
+      <description>Автомобиль Jac RF8, Flagship, 2.0 AT (236 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/0/full.webp?v=04aeaad4d00b</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/1/full.webp?v=be7363019f89</image>
+      </images>
+    </car>
+    <car>
       <unique_id>RUNSJAP39TU006748</unique_id>
       <url>https://jac-samara.ru/cars/jac-t9-20-at-224-hp-4wd-explore-white-2026/</url>
       <mark_id>Jac</mark_id>
@@ -727,6 +748,65 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010425/37/full.webp?v=20e6b01f5289</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010425/38/full.webp?v=07f8dca56eaf</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010425/39/full.webp?v=a1995efba91c</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>RUNSJAPE9TU012089</unique_id>
+      <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-white-2026/</url>
+      <mark_id>Jac</mark_id>
+      <folder_id>T9</folder_id>
+      <year>2026</year>
+      <vin>RUNSJAPE9TU012089</vin>
+      <price>3819000</price>
+      <sale_price>3719000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>100000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012089/0/full.webp?v=45de80de8bd8</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012089/1/full.webp?v=867c516c1f43</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>RUNSJAPE9TU012106</unique_id>
+      <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-white-2026/</url>
+      <mark_id>Jac</mark_id>
+      <folder_id>T9</folder_id>
+      <year>2026</year>
+      <vin>RUNSJAPE9TU012106</vin>
+      <price>3819000</price>
+      <sale_price>3719000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>100000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012106/0/full.webp?v=eb78c0c63ec5</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012106/1/full.webp?v=c96a0a521a11</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>RUNSJAPE9TU013402</unique_id>
+      <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-blue-2026/</url>
+      <mark_id>Jac</mark_id>
+      <folder_id>T9</folder_id>
+      <year>2026</year>
+      <vin>RUNSJAPE9TU013402</vin>
+      <price>3819000</price>
+      <sale_price>3719000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>100000</max_benefit>
+      <color>синий</color>
+      <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г., синий</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU013402/0/full.webp?v=5337b14c753d</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU013402/1/full.webp?v=074391ee860b</image>
       </images>
     </car>
   </cars>
