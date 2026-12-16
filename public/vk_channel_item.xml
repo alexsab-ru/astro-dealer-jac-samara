@@ -2,30 +2,6 @@
 <channel>
   <title>Автомобили</title>
   <item>
-    <id>EBEMARF8XS0025807</id>
-    <link>https://jac-samara.ru/cars/jac-rf8-20-at-236-hp-flagship-white-2026/</link>
-    <brand>Jac</brand>
-    <model>RF8</model>
-    <year>2026</year>
-    <title>Jac RF8 Flagship 2026</title>
-    <image_link>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XS0025807/0/full.webp?v=ab169d9bbbad</image_link>
-    <price>4875000 RUB</price>
-    <sale_price>4500000 RUB</sale_price>
-    <min_price>4500000 RUB</min_price>
-    <max_price>4875000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jac RF8, Flagship, 2.0 AT (236 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>minivan</body_style>
-    <vin>EBEMARF8XS0025807</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EBEMARF8XT0029510</id>
     <link>https://jac-samara.ru/cars/jac-rf8-20-at-236-hp-flagship-black-2026/</link>
     <brand>Jac</brand>
