@@ -718,6 +718,26 @@
       </images>
     </car>
     <car>
+      <unique_id>RUNSJAPE9TU012205</unique_id>
+      <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-black-2026/</url>
+      <mark_id>Jac</mark_id>
+      <folder_id>T9</folder_id>
+      <year>2026</year>
+      <vin>RUNSJAPE9TU012205</vin>
+      <price>3819000</price>
+      <sale_price>3719000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>100000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/0/full.webp?v=c6768739cd30</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/1/full.webp?v=80f5e4d592aa</image>
+      </images>
+    </car>
+    <car>
       <unique_id>RUNSJAPE9TU013402</unique_id>
       <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-blue-2026/</url>
       <mark_id>Jac</mark_id>
