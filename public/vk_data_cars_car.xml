@@ -26,6 +26,8 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/5/full.webp?v=2273f70fd50b</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/6/full.webp?v=51609bf5af6e</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/7/full.webp?v=fb17ef449f9f</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/8/full.webp?v=5e2eeb94a887</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/9/full.webp?v=b91ebcf8c241</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/10/full.webp?v=a06953ba7c01</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/11/full.webp?v=e7bfb5529e3c</image>
       </images>
@@ -601,61 +603,6 @@
       </images>
     </car>
     <car>
-      <unique_id>RUNSJAP39TU010382</unique_id>
-      <url>https://jac-samara.ru/cars/jac-t9-urban-20-at-224-hp-4wd-urban-black-2026/</url>
-      <mark_id>Jac</mark_id>
-      <folder_id>T9</folder_id>
-      <year>2026</year>
-      <vin>RUNSJAP39TU010382</vin>
-      <price>3789000</price>
-      <sale_price>3789000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jac T9, Urban, Urban 2.0 AT (224 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/0/full.webp?v=04abd5f906e5</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/1/full.webp?v=1c7041fafd75</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/2/full.webp?v=5953989a0d6f</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/3/full.webp?v=834804d0b653</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/4/full.webp?v=3c0589dca69d</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/5/full.webp?v=80e805480ba1</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/6/full.webp?v=95e27647afc3</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/7/full.webp?v=b1e577a129ad</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/8/full.webp?v=8ce0e13d6de8</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/9/full.webp?v=e957cddefcaf</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/10/full.webp?v=dc1c8355943c</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/11/full.webp?v=4db0b4579448</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/12/full.webp?v=53138448b6bd</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/13/full.webp?v=8653a176528f</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/14/full.webp?v=54cfcdc0d426</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/15/full.webp?v=f90a5818a3e5</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/16/full.webp?v=29f6a3972a27</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/17/full.webp?v=91c9e38aebd9</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/18/full.webp?v=de1c12e3341b</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/19/full.webp?v=6389b2edced2</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/20/full.webp?v=21d733929977</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/21/full.webp?v=ec5ceafb9b07</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/22/full.webp?v=a480bbd81ce1</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/23/full.webp?v=e986051773ce</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/24/full.webp?v=e2b4ae469870</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/25/full.webp?v=ae2c75b1a48f</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/26/full.webp?v=58c681e5f3fe</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/27/full.webp?v=eb07ed48e7d7</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/28/full.webp?v=0492dfe871f9</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/29/full.webp?v=2c828e24d3c9</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/30/full.webp?v=64ffefea9cd6</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/31/full.webp?v=7b10505109db</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/32/full.webp?v=378a86922b2d</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/33/full.webp?v=a6ec432c7a01</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/34/full.webp?v=f58d6d3ab843</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/35/full.webp?v=305b7cd67e8a</image>
-        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAP39TU010382/36/full.webp?v=d39aa8cb5403</image>
-      </images>
-    </car>
-    <car>
       <unique_id>RUNSJAP39TU010425</unique_id>
       <url>https://jac-samara.ru/cars/jac-t9-urban-20-at-224-hp-4wd-urban-white-2026/</url>
       <mark_id>Jac</mark_id>
@@ -741,6 +688,8 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/9/full.webp?v=358cf9bbdb30</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/10/full.webp?v=e8504de60e81</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/11/full.webp?v=c9bbcf2d325a</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/12/full.webp?v=b57ec2b906f0</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/13/full.webp?v=07ee3cbdce28</image>
       </images>
     </car>
     <car>
@@ -770,6 +719,8 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/9/full.webp?v=358cf9bbdb30</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/10/full.webp?v=e8504de60e81</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/11/full.webp?v=c9bbcf2d325a</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/12/full.webp?v=b57ec2b906f0</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/13/full.webp?v=07ee3cbdce28</image>
       </images>
     </car>
     <car>
