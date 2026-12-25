@@ -34,6 +34,8 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/13/full.webp?v=cc0c61e82bec</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/14/full.webp?v=2c3b5ad853df</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/15/full.webp?v=a50b829a3150</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/16/full.webp?v=1a6a252a744b</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/EBEMARF8XT0029510/17/full.webp?v=d3adbeb6552d</image>
       </images>
     </car>
     <car>
@@ -698,6 +700,8 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/15/full.webp?v=f18b06a5ee50</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/16/full.webp?v=305488383bb7</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/17/full.webp?v=f0d47f79cbf2</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/18/full.webp?v=f13d1b6b63d2</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/19/full.webp?v=6f4d03cb69ab</image>
       </images>
     </car>
     <car>
@@ -733,6 +737,27 @@
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/15/full.webp?v=f18b06a5ee50</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/16/full.webp?v=305488383bb7</image>
         <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/17/full.webp?v=f0d47f79cbf2</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/18/full.webp?v=f13d1b6b63d2</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU012205/19/full.webp?v=6f4d03cb69ab</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>RUNSJAPE9TU013066</unique_id>
+      <url>https://jac-samara.ru/cars/jac-t9-20d-at-168-hp-4wd-explore-white-2026/</url>
+      <mark_id>Jac</mark_id>
+      <folder_id>T9</folder_id>
+      <year>2026</year>
+      <vin>RUNSJAPE9TU013066</vin>
+      <price>3819000</price>
+      <sale_price>3719000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>100000</max_benefit>
+      <color>белый</color>
+      <description>Автомобиль Jac T9, Explore, 2.0d AT (168 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU013066/0/full.webp?v=f730dcc796bf</image>
+        <image>https://img.upspace.ru/cars/jac-samara.ru/new/RUNSJAPE9TU013066/1/full.webp?v=c44cd83fd0c6</image>
       </images>
     </car>
     <car>
