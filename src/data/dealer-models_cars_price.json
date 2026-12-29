@@ -7,6 +7,12 @@
   },
   {
     "brand": "Jac",
+    "model": "T8",
+    "price": 2680000,
+    "benefit": 450000
+  },
+  {
+    "brand": "Jac",
     "model": "T9",
     "price": 3419000,
     "benefit": 300000
